@@ -29,7 +29,7 @@
     "chokidar": "^3.5.3",
     "glob": "^14.0.6",
     "mime-types": "^2.1.35",
-    "unzipper": "^0.10.14",
+    "unzipper": "^0.12.5",
     "zod": "^4.6.7"
   },
   "devDependencies": {
